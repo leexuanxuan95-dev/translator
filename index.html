@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lingo — On-device translator for iPhone</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Translate menus, contracts, conversations on your iPhone. Pure on-device. No upload. No subscription trap.">
+<style>
+  :root { --bg:#F6EFE4; --ink:#23211D; --accent:#8A6E4B; --card:#fff; --muted:#6f6a63; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10131A; --ink:#E8ECF2; --accent:#8DB3FF; --card:#1B2030; --muted:#8c93a3; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:-apple-system,system-ui,BlinkMacSystemFont,'SF Pro Text',Helvetica,sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 24px; }
+  .icon { width: 64px; height: 64px; border-radius: 16px;
+          background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 60%, white));
+          display:grid; place-items:center; color:white; font-weight: 700; font-size: 28px; }
+  h1 { font-size: 32px; margin: 0; line-height: 1.15; }
+  .tag { color: var(--muted); margin-top: 6px; }
+  h2 { margin-top: 32px; font-size: 20px; }
+  .card { background: var(--card); border-radius: 18px; padding: 18px 20px; margin: 18px 0;
+          box-shadow: 0 1px 0 rgba(0,0,0,0.04); }
+  ul { padding-left: 18px; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+  .badge { display:inline-block; padding: 2px 8px; border-radius: 999px;
+           background: color-mix(in srgb, var(--accent) 20%, transparent);
+           color: var(--accent); font-size: 12px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="icon">L</div>
+    <div>
+      <h1>Lingo</h1>
+      <div class="tag">Translate menus, signs, contracts, conversations. <em>On this device.</em></div>
+    </div>
+  </header>
+
+  <section class="card">
+    <p>Lingo is an iPhone translator that runs on Apple's on-device Translation framework. Once a language pack is downloaded, every translation happens locally — perfect for flights, foreign SIMs, sensitive documents.</p>
+    <p>No backend. No analytics. No third-party SDK. <span class="badge">Data Not Collected</span></p>
+  </section>
+
+  <h2>What's in v1.0</h2>
+  <ul>
+    <li>Text translate between 20+ language pairs.</li>
+    <li>Photo OCR — snap a menu, get the translation overlaid on the image.</li>
+    <li>Conversation mode with big captions and on-device speech recognition.</li>
+    <li>PDF / Markdown translation that preserves page count <span class="badge">Pro+</span></li>
+    <li>Travel phrasebook (restaurant, transport, emergency, hotel, shopping).</li>
+    <li>Apple Watch — speak from your wrist.</li>
+    <li>Widget for clipboard translate + saved phrases.</li>
+    <li>Safari Web Extension — one-tap page translate <span class="badge">Pro+</span></li>
+    <li>Siri Shortcuts + Spotlight indexing.</li>
+  </ul>
+
+  <h2>Pricing</h2>
+  <ul>
+    <li><strong>Free</strong> — 50 text + 5 photo + 10 min conversation per day.</li>
+    <li><strong>Pro</strong> — $4.99/mo or $29.99/yr · 7-day free trial · unlimited everyday use.</li>
+    <li><strong>Pro+</strong> — $9.99/mo or $59.99/yr · 14-day free trial · PDF, Safari, custom phrasebooks, Family share, iCloud sync.</li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="privacy.html">Privacy Policy</a></li>
+    <li><a href="eula.html">Terms of Use (EULA)</a></li>
+    <li><a href="support.html">Support</a></li>
+  </ul>
+
+  <footer>
+    © Zhang Jiahao · made for iPhone and iPad on iOS 18+.<br>
+    Lingo is a general-purpose translator and is not a certified translation service. For binding contracts, medical, or legal documents please consult a certified human translator.
+  </footer>
+</div>
+</body>
+</html>
